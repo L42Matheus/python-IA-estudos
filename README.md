@@ -48,6 +48,19 @@ pip install -e .[dev]
 pytest
 ```
 
+## Fluxo de estudo
+
+Este repositorio vai seguir um ciclo enxuto:
+
+1. Codex prepara um exercicio por vez.
+2. Voce implementa a solucao em `solution.py`.
+3. Voce roda os testes.
+4. Codex revisa sua implementacao.
+5. Voce refatora.
+6. Voce faz o commit.
+
+Regra principal: manter apenas um exercicio ativo por vez em cada etapa de estudo.
+
 ## Regras do repositório
 
 - Priorize constancia sobre volume.
@@ -57,6 +70,6 @@ pytest
 
 ## Proximos passos
 
-- Iniciar a fase de Python Core.
+- Finalizar o exercicio ativo atual.
 - Registrar o primeiro dia de estudo no `STUDY_LOG.md`.
-- Expandir exercicios simples antes de iniciar temas avancados.
+- Avancar para o proximo modulo somente depois de fechar o exercicio do dia.

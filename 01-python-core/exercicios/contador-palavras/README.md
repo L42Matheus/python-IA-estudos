@@ -15,7 +15,7 @@ Implementar uma funcao que receba um texto e retorne a quantidade de palavras en
 ## Arquivos
 
 - `solution.py`: implementacao da solucao.
-- `test_solution.py`: testes automatizados com `pytest`.
+- `test_contador_palavras.py`: testes automatizados com `pytest`.
 
 ## Exemplo
 

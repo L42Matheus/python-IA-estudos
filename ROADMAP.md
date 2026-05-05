@@ -17,6 +17,7 @@ Entregas sugeridas:
 - 10 a 20 exercicios pequenos.
 - Exercicios com `solution.py` e `test_solution.py`.
 - Revisao semanal dos erros mais recorrentes.
+- Refatoracao apos revisao tecnica.
 
 ## Fase 2 - Backend
 
@@ -76,6 +77,6 @@ Entregas sugeridas:
 
 ## Ritmo recomendado
 
-- Diario: 30 a 90 minutos.
+- Diario: 1 exercicio por vez, com 30 a 90 minutos.
 - Semanal: revisar o que foi estudado e atualizar o log.
 - Mensal: escolher um projeto pequeno para consolidacao.

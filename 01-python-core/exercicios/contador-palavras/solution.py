@@ -1,8 +1,15 @@
 
-"""Return the number of words in a text."""
-def countLetters(text: str) -> int:
 
-    cleanedText = text.strip()
-    if not cleanedText:
+
+
+
+def count_words(text: str) -> int:
+    """Return the number of words in a text."""
+    cleaned_text = text.strip()
+
+    if not cleaned_text:
         return 0
-    return len(cleanedText.split())
+
+    total = len(cleaned_text.split())
+
+    return total

@@ -20,6 +20,7 @@ dev = [
 minversion = "8.0"
 addopts = "-ra"
 python_files = ["test_*.py"]
+testpaths = ["01-python-core"]
 
 [tool.ruff]
 line-length = 88
